@@ -1,0 +1,44 @@
+[
+  {
+    "id": "job-001",
+    "source_url": "https://example.com/jobs/001",
+    "scraped_at": "2024-01-15T10:30:00Z",
+    "title": "Développeur Full Stack React/Node.js - CDI",
+    "company": "TechCorp",
+    "description": "Nous recherchons un développeur Full Stack expérimenté pour rejoindre notre équipe produit. Vous travaillerez sur notre plateforme SaaS utilisée par 10000+ clients.\n\nMissions :\n- Développement de nouvelles fonctionnalités (React, TypeScript)\n- Architecture backend (Node.js, PostgreSQL)\n- Code reviews et mentorat juniors\n- Participation aux décisions techniques\n\nProfil recherché :\n- 3-5 ans d'expérience en développement web\n- Maîtrise React, Node.js, SQL\n- Expérience API REST et microservices\n- Anglais professionnel requis\n\nNous offrons :\n- Salaire 45-55K€ selon expérience\n- Télétravail 3j/semaine\n- Tickets restaurant, mutuelle\n- Budget formation 2000€/an",
+    "location": "Paris, France",
+    "raw_metadata": {
+      "posted_date": "2024-01-15"
+    }
+  },
+  {
+    "id": "job-002",
+    "source_url": "https://example.com/jobs/002",
+    "scraped_at": "2024-01-15T11:00:00Z",
+    "title": "Data Scientist - Machine Learning - CDI",
+    "company": "FinanceAI",
+    "description": "Scale-up fintech cherche Data Scientist pour renforcer son équipe AI/ML.\n\nProjet : Modèles de détection de fraude et scoring crédit.\n\nResponsabilités :\n- Développement et déploiement de modèles ML (Python, scikit-learn, TensorFlow)\n- Feature engineering sur données transactionnelles\n- A/B testing et monitoring modèles en production\n- Collaboration avec équipes data engineering et produit\n\nProfil :\n- Master/PhD en Data Science, Stats ou équivalent\n- 2+ ans d'expérience ML en production\n- Python (pandas, numpy, ML libs), SQL avancé\n- Connaissance MLOps (Docker, Kubernetes) un plus\n\nCDI - 50-65K€ - Full remote possible",
+    "location": "Lyon, France",
+    "raw_metadata": {}
+  },
+  {
+    "id": "job-003",
+    "source_url": "https://example.com/jobs/003",
+    "scraped_at": "2024-01-15T11:15:00Z",
+    "title": "Stage développement mobile Flutter - 6 mois",
+    "company": "MobileStartup",
+    "description": "Startup en pleine croissance recherche stagiaire développeur mobile.\n\nTu participeras au développement de notre app iOS/Android (100k+ utilisateurs) :\n- Implémentation de nouvelles features (Flutter/Dart)\n- Corrections de bugs\n- Tests et documentation\n\nProfil :\n- Étudiant en école d'ingénieur ou équivalent (Bac+4/5)\n- Bases en développement mobile (Flutter apprécié)\n- Motivé et curieux\n\nStage 6 mois - Gratification légale - Locaux Paris 11e - Ambiance startup",
+    "location": "Paris 11e",
+    "raw_metadata": {}
+  },
+  {
+    "id": "job-004",
+    "source_url": "https://example.com/jobs/004",
+    "scraped_at": "2024-01-15T12:00:00Z",
+    "title": "Chef de projet digital",
+    "company": null,
+    "description": "Agence web recherche profil polyvalent pour accompagnement clients sur projets digitaux variés. Contexte dynamique, clients grand compte.",
+    "location": "Bordeaux",
+    "raw_metadata": {}
+  }
+]

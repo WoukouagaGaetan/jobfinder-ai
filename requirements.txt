@@ -1,0 +1,33 @@
+# Azure SDK - Versions compatibles
+azure-storage-blob==12.19.0
+azure-search-documents==11.4.0
+azure-core==1.29.5
+azure-identity==1.15.0
+
+# OpenAI (pour Azure OpenAI)
+openai==1.10.0
+
+# Framework Web
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Validation de données
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Configuration
+python-dotenv==1.0.0
+
+# Traitement de données
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+
+# Utilitaires
+requests==2.31.0
+aiofiles==23.2.1
+httpx==0.26.0
+
+# Logging
+python-json-logger==2.0.7
